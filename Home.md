@@ -6,5 +6,6 @@
 
 ##Pick image
 1. SharedPreferences
+1. Fragmentのライフサイクル、setRetainInstance()
 1. KitKat以降のMediaStoreURI  
 http://stackoverflow.com/questions/19834842/android-gallery-on-kitkat-returns-different-uri-for-intent-action-get-content
