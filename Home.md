@@ -1,5 +1,10 @@
 #PGMA:Proving Grounds of The M. A.
-##Take Photo
+##Take photo
 1. DCIMパスの取得方法
 1. String arrayからリソースIDを得る事
 1. Intentによるカメラ連携で必要なPermissionはWRITE_EXTERNAL_STORAGEだけであること
+
+##Pick image
+1. SharedPreferences
+1. KitKat以降のMediaStoreURI  
+http://stackoverflow.com/questions/19834842/android-gallery-on-kitkat-returns-different-uri-for-intent-action-get-content
