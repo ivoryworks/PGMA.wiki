@@ -9,3 +9,8 @@
 1. Fragmentのライフサイクル、setRetainInstance()
 1. KitKat以降のMediaStoreURI  
 http://stackoverflow.com/questions/19834842/android-gallery-on-kitkat-returns-different-uri-for-intent-action-get-content
+
+##Stopwatch
+1. AsyncTask
+1. システム時刻(ミリ秒)を得る事
+1. String#format() 文字列のフォーマッティング
