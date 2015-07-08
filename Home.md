@@ -18,3 +18,5 @@ http://stackoverflow.com/questions/19834842/android-gallery-on-kitkat-returns-di
 ##Robotium punchball
 1. Navigation Drawerを開く、アイテムを選択する  
 setNavigationDrawer(Solo.OPENED)では開かない事について
+1. EditTextへの文字列挿入
+1. Assertが使える事
