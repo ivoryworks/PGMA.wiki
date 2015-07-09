@@ -20,3 +20,7 @@ http://stackoverflow.com/questions/19834842/android-gallery-on-kitkat-returns-di
 setNavigationDrawer(Solo.OPENED)では開かない事について
 1. EditTextへの文字列挿入
 1. Assertが使える事
+
+##Image rotate
+1. GridLayout
+1. DrawableリソースからBitmapへの変換
