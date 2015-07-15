@@ -24,3 +24,9 @@ setNavigationDrawer(Solo.OPENED)では開かない事について
 ##Image rotate
 1. GridLayout
 1. DrawableリソースからBitmapへの変換
+
+##Progress variation
+
+##Image crop
+1. Inputstream
+1. 画像の切抜き
